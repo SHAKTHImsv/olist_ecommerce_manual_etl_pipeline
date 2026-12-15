@@ -1,0 +1,57 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data Files & Outputs (Prevents large file push errors)
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.json
+*.avro
+*.orc
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.db
+*.sqlite
+*.sqlite3
+data/
+datasets/
+output/
+outputs/
+raw/
+processed/
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Logs
+*.log
+logs/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
